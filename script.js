@@ -1,7 +1,4 @@
-/* ============================================================
-   Academic Portfolio — script.js
-   Mobile navigation, header state, scroll reveals
-   ============================================================ */
+
 
 (function () {
   "use strict";
